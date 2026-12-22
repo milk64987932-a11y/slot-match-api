@@ -59,3 +59,4 @@ Java 21, Spring Boot 3.5, Spring Web, Spring Data JPA, Validation, H2(인메모�
 
 - 수락하면 요청 상태와 할 일 담당자가 함께 바뀐다. 하나만 저장되면 "수락했는데 담당자가 없는" 상태가 생기므로 하나의 트랜잭션으로 묶었다.
 - 같은 요청에 수락과 거절이 동시에 들어오면 둘 다 `PENDING`을 읽고 통과할 수 있다. `AssignRequest`에 `@Version`(낙관적 락)을 두어 먼저 커밋한 쪽만 성공하고, 늦은 쪽은 롤백된 뒤 409를 받는다.
+Git 브랜치와 PR 연습중입니다.
